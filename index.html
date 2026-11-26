@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Menu principal">
+      <a class="logo" href="#inicio">&lt;Gabriel /&gt;</a>
+      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Abrir menu">☰</button>
+      <div id="links"><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></div>
+    </nav>
+  </header>
+  <main class="container">
+    <section id="inicio" class="hero">
+      <div><p class="tag">OLÁ, MUNDO!</p><h1>Gabriel Cardozo de Melo<span>.</span></h1><p class="typing" id="typing">Estudante de tecnologia</p><p>Estudante de Análise e Desenvolvimento de Sistemas, explorando o universo da programação e do desenvolvimento web.</p><a class="btn" href="#projetos">Conheça meus projetos →</a></div>
+      <img class="perfil" src="imagens/perfil.jpg" alt="Foto de perfil" width="280" height="280">
+    </section>
+    <section id="sobre" class="reveal"><p class="tag">01 / APRESENTAÇÃO</p><h2>Sobre mim</h2><p>Sou estudante de Análise e Desenvolvimento de Sistemas no UDF Centro Universitário. Tenho interesse em programação, bancos de dados e desenvolvimento web. Busco aprimorar meus conhecimentos por meio de projetos acadêmicos e da prática de novas tecnologias. Pretendo atuar profissionalmente na área de desenvolvimento de sistemas e sites, aprimorando minhas habilidades e adquirindo experiência com novas tecnologias.</p></section>
+    <section id="habilidades" class="reveal"><p class="tag">02 / TECNOLOGIAS</p><h2>Minhas habilidades</h2><div class="skills"><article>HTML <small>Estrutura web</small></article><article>CSS <small>Design responsivo</small></article><article>JavaScript <small>Interatividade</small></article><article>Python <small>Lógica de programação</small></article><article>C <small>Algoritmos</small></article><article>MySQL <small>Banco de dados</small></article></div></section>
+    <section id="projetos" class="reveal"><p class="tag">03 / PORTFÓLIO</p><h2>Meus projetos</h2><div class="projects">
+      <article><span class="tag">C / 01</span><h3>Monitoramento de temperaturas</h3><p>Sistema de monitoramento com validação de entradas e alertas de temperatura.</p></article>
+      <article><span class="tag">C / 02</span><h3>Cadastro de equipamentos</h3><p>Cadastro e consulta de equipamentos com armazenamento em arquivo de texto.</p></article>
+      <article><span class="tag">C / 03</span><h3>Calculadora de matrizes</h3><p>Projeto acadêmico para cadastro de matrizes e operações matemáticas.</p></article>
+      <article><span class="tag">MYSQL / 04</span><h3>Banco de dados de Fórmula 1</h3><p>Modelagem de pilotos, equipes, corridas e consultas SQL.</p></article>
+      <article><span class="tag">HTML + CSS / 05</span><h3>Site da Seleção Brasileira</h3><p>Página web temática sobre futebol e a Seleção Brasileira.</p></article>
+    </div></section>
+    <section id="contato" class="reveal"><p class="tag">04 / CONEXÕES</p><h2>Contato</h2><p>Conheça meus trabalhos e acompanhe minha evolução na programação.</p><a class="btn" href="https://github.com/GabrielMelo-777" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <a class="btn" href="mailto:gabrielmelocard@gmail.com">E-mail ↗</a></section>
+  </main>
+  <footer>© <span id="ano">2026</span> Gabriel Cardozo de Melo · Desenvolvido com HTML, CSS e JavaScript.</footer>
+  <aside class="avatar-guia" id="avatar-guia" aria-label="Guia do portfólio">
+    <button type="button" id="avatar-toggle" aria-expanded="true" aria-controls="avatar-fala" aria-label="Ocultar fala do avatar">
+      <img src="imagens/avatar.png" alt="Avatar em pixel art" width="64" height="96">
+    </button>
+    <p id="avatar-fala">Este sou eu!</p>
+  </aside>
+</body>
+</html>
